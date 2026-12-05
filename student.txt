@@ -26,3 +26,5 @@ Aptitude Score: 94 percentile
 Placement Status: Eligible for Tier-1 Drives
 Eligible Tier: Tier-1 (>= 8.0 CGPA)
 Resume Verified: Yes
+GitHub Handle: @RohanDeshmukh26
+Portfolio Verified: Yes
