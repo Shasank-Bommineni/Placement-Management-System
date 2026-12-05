@@ -5,3 +5,4 @@ Company Reference: CMP-201
 Drive Stage: Registration Open
 Verification Officer: Pending
 Resume Snapshot: rohan_resume_v2.pdf
+Consent Signed: Yes
