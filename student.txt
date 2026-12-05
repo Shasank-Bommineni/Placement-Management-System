@@ -1,6 +1,6 @@
 === STUDENT REGISTRATION MODULE ===
 Student ID: STU-2026-104
-Full Name: Rohan Deshmukh
+Full Name: Rohan Deshmukh (Verified)
 Department: Computer Science and Engineering
 Batch Year: 2026
 Campus: Main Academic Block
@@ -11,8 +11,8 @@ Contact Phone: +91-98450-11204
 Email: rohan.deshmukh@campus.edu
 
 === ACADEMIC PROFILE ===
-Semester: 7
-CGPA: 8.42
+Semester: 8
+CGPA: 8.64
 Active Backlogs: 0
 Specialization: Cloud & Distributed Systems
 Honors Track: Pending

@@ -1,0 +1,4 @@
+=== VCA WORKING NOTES ===
+- Keep commits atomic and scoped per module.
+- Coordinate README.md edits between Developer 1 and Developer 2.
+- Never commit secrets, temporary files, or local logs.
