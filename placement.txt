@@ -6,3 +6,4 @@ Drive Stage: Registration Open
 Verification Officer: Pending
 Resume Snapshot: rohan_resume_v2.pdf
 Consent Signed: Yes
+Eligibility Validation: CGPA >= 7.5 and Backlogs == 0
