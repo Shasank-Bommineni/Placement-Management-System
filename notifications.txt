@@ -1,0 +1,4 @@
+=== PLACEMENT NOTIFICATION MODULE ===
+Channel 1: Campus Email Alerts (Drive Shortlist & Interview Slot)
+Channel 2: SMS Reminders (24h Before Assessment)
+Channel 3: Portal Dashboard Banner
