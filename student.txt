@@ -23,6 +23,6 @@ Coding Assessment: Cleared
 Aptitude Score: 94 percentile
 
 === ELIGIBILITY STATUS ===
-Placement Status: Pending Verification
-Eligible Tier: Unassigned
-Resume Verified: No
+Placement Status: Eligible for Tier-1 Drives
+Eligible Tier: Tier-1 (>= 8.0 CGPA)
+Resume Verified: Yes
