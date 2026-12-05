@@ -2,3 +2,4 @@
 - Keep commits atomic and scoped per module.
 - Coordinate README.md edits between Developer 1 and Developer 2.
 - Never commit secrets, temporary files, or local logs.
+- Local WIP: Review recruiter notification channels prior to release.
