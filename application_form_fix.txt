@@ -1,0 +1,3 @@
+=== APPLICATION FORM DEFECT PATCH ===
+Fix: Prevent duplicate submission when student double-clicks Submit.
+Validation: Idempotency key enforced per (Student ID, Company ID).
