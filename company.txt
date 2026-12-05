@@ -1,0 +1,7 @@
+=== COMPANY AND JOB POSTING MODULE ===
+Company ID: CMP-201
+Company Name: FinEdge Technologies
+Job Role: Software Development Engineer
+Package (CTC): 14.0 LPA
+Minimum CGPA Required: 7.50
+Allowed Backlogs: 0
