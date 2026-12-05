@@ -5,3 +5,6 @@ Job Role: Software Development Engineer
 Package (CTC): 14.0 LPA
 Minimum CGPA Required: 7.50
 Allowed Backlogs: 0
+Job Location: Bengaluru
+Work Mode: Hybrid
+Application Deadline: 2026-12-20

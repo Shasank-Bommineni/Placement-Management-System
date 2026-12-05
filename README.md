@@ -1,6 +1,6 @@
 # College Placement Management System
 
-Official platform for the College Placement Management System — Student Registration & Profile Portal (Developer 1).
+Official platform for the College Placement Management System — Unified Student Registration & Profile Portal (Dev 1) and Company Drives & Job Posting Board (Dev 2).
 
 ## Modules
 - Developer 1: Student Registration and Profile Management
