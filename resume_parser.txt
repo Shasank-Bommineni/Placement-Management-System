@@ -1,2 +1,3 @@
 === RESUME PARSER MODULE ===
 Supported Formats: PDF, DOCX
+Skill Keyword Matcher: Python, Java, SQL, Cloud
