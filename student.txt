@@ -1,0 +1,28 @@
+=== STUDENT REGISTRATION MODULE ===
+Student ID: STU-2026-104
+Full Name: Rohan Deshmukh
+Department: Computer Science and Engineering
+Batch Year: 2026
+Campus: Main Academic Block
+Faculty Mentor: Prof. S. Nair
+Advisor Office: CSE-214
+Admission Mode: Regular
+Contact Phone: +91-98450-11204
+Email: rohan.deshmukh@campus.edu
+
+=== ACADEMIC PROFILE ===
+Semester: 7
+CGPA: 8.42
+Active Backlogs: 0
+Specialization: Cloud & Distributed Systems
+Honors Track: Pending
+Credits Earned: 146
+Internship Credits: 4
+Attendance Percentage: 92%
+Coding Assessment: Cleared
+Aptitude Score: 94 percentile
+
+=== ELIGIBILITY STATUS ===
+Placement Status: Pending Verification
+Eligible Tier: Unassigned
+Resume Verified: No
