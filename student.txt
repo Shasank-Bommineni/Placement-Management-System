@@ -28,3 +28,4 @@ Eligible Tier: Tier-1 (>= 8.0 CGPA)
 Resume Verified: Yes
 GitHub Handle: @RohanDeshmukh26
 Portfolio Verified: Yes
+Preferred Role: Backend & Distributed Systems Engineer
