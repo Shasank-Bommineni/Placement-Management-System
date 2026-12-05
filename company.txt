@@ -8,3 +8,4 @@ Allowed Backlogs: 0
 Job Location: Bengaluru
 Work Mode: Hybrid
 Application Deadline: 2026-12-20
+Internship Stipend: 35000 INR/month (Updated via GitHub Web)
