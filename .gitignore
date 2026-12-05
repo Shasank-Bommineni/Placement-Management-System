@@ -1,4 +1,5 @@
 # Logs and temporary files
+*.log
 *.tmp
 
 # Environment variables (never commit real secrets)
