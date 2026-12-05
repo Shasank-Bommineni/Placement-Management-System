@@ -1,6 +1,6 @@
 # College Placement Management System
 
-Centralized platform managing student registrations, company recruitment drives, and placement eligibility workflows.
+Official platform for the College Placement Management System — Company Drives & Job Posting Board (Developer 2).
 
 ## Modules
 - Developer 1: Student Registration and Profile Management
